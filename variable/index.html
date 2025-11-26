@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonctions JavaScript - Exercices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Fonctions JavaScript - Exercices</h1>
+        
+        <!-- Fonctions de manipulation de chaînes -->
+        <div class="function-group">
+            <h2>🔤 Fonctions de manipulation de chaînes</h2>
+            
+            <!-- Inverser une chaîne -->
+            <div class="test-case">
+                <h3>1. Inverser une chaîne</h3>
+                <input type="text" id="chaineInverser" placeholder="Entrez une chaîne" value="Bonjour">
+                <button onclick="testerInverser()">Tester</button>
+                <div class="result" id="resultInverser"></div>
+            </div>
+            
+            <!-- Compter les caractères -->
+            <div class="test-case">
+                <h3>2. Compter les caractères</h3>
+                <input type="text" id="chaineCompter" placeholder="Entrez une chaîne" value="JavaScript">
+                <button onclick="testerCompter()">Tester</button>
+                <div class="result" id="resultCompter"></div>
+            </div>
+            
+            <!-- Mise en majuscules -->
+            <div class="test-case">
+                <h3>3. Mise en majuscules des mots</h3>
+                <textarea id="phraseMajuscules" placeholder="Entrez une phrase">bonjour le monde</textarea>
+                <button onclick="testerMajuscules()">Tester</button>
+                <div class="result" id="resultMajuscules"></div>
+            </div>
+        </div>
+        
+        <!-- Fonctions de tableau -->
+        <div class="function-group">
+            <h2>📊 Fonctions de tableau</h2>
+            
+            <!-- Max et Min -->
+            <div class="test-case">
+                <h3>4. Trouver le maximum et minimum</h3>
+                <input type="text" id="tableauNombres" placeholder="Entrez des nombres séparés par des virgules" value="3,7,2,9,1,5">
+                <button onclick="testerMaxMin()">Tester</button>
+                <div class="result" id="resultMaxMin"></div>
+            </div>
+            
+            <!-- Somme -->
+            <div class="test-case">
+                <h3>5. Somme d'un tableau</h3>
+                <input type="text" id="tableauSomme" placeholder="Entrez des nombres séparés par des virgules" value="1,2,3,4,5">
+                <button onclick="testerSomme()">Tester</button>
+                <div class="result" id="resultSomme"></div>
+            </div>
+            
+            <!-- Filtrer -->
+            <div class="test-case">
+                <h3>6. Filtrer un tableau</h3>
+                <input type="text" id="tableauFiltrer" placeholder="Entrez des nombres" value="1,5,8,2,9,3">
+                <input type="text" id="conditionFiltrer" placeholder="Condition (ex: >4)" value=">4">
+                <button onclick="testerFiltrer()">Tester</button>
+                <div class="result" id="resultFiltrer"></div>
+            </div>
+        </div>
+        
+        <!-- Fonctions mathématiques -->
+        <div class="function-group">
+            <h2>🧮 Fonctions mathématiques</h2>
+            
+            <!-- Factorielle -->
+            <div class="test-case">
+                <h3>7. Factorielle</h3>
+                <input type="number" id="nombreFactorielle" placeholder="Entrez un nombre" value="5">
+                <button onclick="testerFactorielle()">Tester</button>
+                <div class="result" id="resultFactorielle"></div>
+            </div>
+            
+            <!-- Nombre premier -->
+            <div class="test-case">
+                <h3>8. Vérification nombre premier</h3>
+                <input type="number" id="nombrePremier" placeholder="Entrez un nombre" value="17">
+                <button onclick="testerPremier()">Tester</button>
+                <div class="result" id="resultPremier"></div>
+            </div>
+            
+            <!-- Fibonacci -->
+            <div class="test-case">
+                <h3>9. Suite de Fibonacci</h3>
+                <input type="number" id="termesFibonacci" placeholder="Nombre de termes" value="8">
+                <button onclick="testerFibonacci()">Tester</button>
+                <div class="result" id="resultFibonacci"></div>
+            </div>
+        </div>
+        
+        <!-- Bouton pour tout tester -->
+        <button onclick="toutTester()" class="button">
+    🧪Tout rester
+</button>
+ 
+    </div>
+
+    <script src=script.js></script>
+</body>
+</html>
